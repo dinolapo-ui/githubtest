@@ -1,0 +1,3 @@
+C:/Users/T.U.F/OneDrive/Documents/S.A.G.A/build/CMakeFiles/saga.dir
+C:/Users/T.U.F/OneDrive/Documents/S.A.G.A/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/T.U.F/OneDrive/Documents/S.A.G.A/build/CMakeFiles/ZERO_CHECK.dir
