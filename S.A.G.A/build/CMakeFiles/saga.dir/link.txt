@@ -1,3 +1,0 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\saga.dir/objects.a
-C:\mingw64\bin\ar.exe qc CMakeFiles\saga.dir/objects.a @CMakeFiles\saga.dir\objects1.rsp
-C:\mingw64\bin\c++.exe -Wl,--whole-archive CMakeFiles\saga.dir/objects.a -Wl,--no-whole-archive -o saga.exe -Wl,--out-implib,libsaga.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\saga.dir\linkLibs.rsp
